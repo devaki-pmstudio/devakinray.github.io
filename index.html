@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0d1117">
+<meta name="description" content="Devaki Nandan Ray: Program & Delivery Manager working across EdTech, executive education, academic operations and learner experience.">
+<title>Devaki Nandan Ray | Program & Delivery Manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d1117;--panel:#161b22;--panel2:#1c2128;--line:#30363d;
+  --text:#e6edf3;--muted:#919ba7;--green:#3fb950;--blue:#58a6ff;
+  --purple:#bc8cff;--yellow:#d29922;--max:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:15px/1.7 "DM Sans",sans-serif}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(13,17,23,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:-.02em}
+.mark{width:34px;height:34px;border:1px solid #53606d;border-radius:9px;display:grid;place-items:center;color:var(--green);font:500 13px "DM Mono",monospace;background:var(--panel)}
+.navlinks{display:flex;gap:25px;color:var(--muted);font-size:13px}
+.navlinks a:hover,.textlink:hover{color:var(--blue)}
+.navright{display:flex;align-items:center;gap:10px}
+.pill{border:1px solid var(--line);border-radius:999px;padding:6px 11px;color:var(--muted);font:11px "DM Mono",monospace}
+.hero{padding:86px 0 66px;display:grid;grid-template-columns:1.35fr .65fr;gap:54px;align-items:center}
+.eyebrow{font:12px "DM Mono",monospace;color:var(--green);letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;letter-spacing:-.035em}
+h1{font-size:clamp(42px,6vw,70px);line-height:1.02;margin-bottom:18px}
+h1 span{color:var(--blue)}
+.lead{font-size:18px;line-height:1.65;color:#b5c0cc;max-width:690px}
+.hero-note{margin-top:20px;color:var(--muted);font-size:13px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:11px 16px;border-radius:7px;border:1px solid var(--line);font-size:13px;font-weight:600;transition:.2s}
+.btn.primary{background:#238636;border-color:#238636;color:white}
+.btn:hover{transform:translateY(-2px);border-color:var(--blue)}
+.profile-card{background:linear-gradient(145deg,#19232e,#121820);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:0 18px 55px #0003}
+.profile-top{display:flex;align-items:center;gap:13px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.avatar{width:48px;height:48px;border-radius:12px;background:#263b50;color:#9cc9ff;display:grid;place-items:center;font:600 16px "DM Mono",monospace}
+.profile-name{font-weight:700}.profile-handle{color:var(--muted);font:11px "DM Mono",monospace}
+.status{display:flex;align-items:center;gap:8px;color:#b8c5d1;font-size:12px;margin:18px 0}
+.dot{width:8px;height:8px;background:var(--green);border-radius:50%;box-shadow:0 0 0 4px #3fb9501c}
+.profile-list{display:grid;gap:12px}
+.profile-row{display:flex;justify-content:space-between;gap:12px;font-size:12px}
+.profile-row span:first-child{color:var(--muted)}
+.profile-row strong{font-weight:600;text-align:right}
+.section{padding:62px 0;border-top:1px solid var(--line)}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:26px}
+.kicker{font:11px "DM Mono",monospace;color:var(--green);text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px}
+h2{font-size:clamp(27px,4vw,38px);line-height:1.15}
+.sub{color:var(--muted);font-size:13px;max-width:520px}
+.about-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:35px}
+.copy p{color:#b5c0cc;margin-bottom:14px}
+.copy strong{color:var(--text)}
+.sidebox{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px}
+.sidebox h3{font-size:15px;margin-bottom:13px}
+.fact{padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}
+.fact:last-child{border:0}.fact small{display:block;color:var(--muted);font-size:11px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:26px}
+.metric{padding:17px;background:var(--panel);border:1px solid var(--line);border-radius:9px}
+.metric b{display:block;font:600 29px "Space Grotesk",sans-serif;color:var(--text)}
+.metric span{color:var(--muted);font-size:11px}
+.repo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.repo{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column;min-height:205px;transition:.2s}
+.repo:hover{border-color:#586574;transform:translateY(-3px)}
+.repo-title{display:flex;align-items:center;gap:10px;color:var(--blue);font-weight:700;font-size:15px}
+.repo-icon{color:var(--muted);font:16px "DM Mono",monospace}
+.repo p{color:var(--muted);font-size:13px;margin:12px 0 18px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+.tag{border:1px solid var(--line);border-radius:999px;padding:4px 9px;color:#aeb9c5;font:10px "DM Mono",monospace}
+.repo-foot{margin-top:15px;display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:11px}
+.status-tag{color:var(--yellow)}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.skill{padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:9px}
+.skill h3{font-size:15px;margin-bottom:7px}
+.skill p{color:var(--muted);font-size:12px}
+.tools{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+.tool{padding:8px 12px;background:var(--panel2);border:1px solid var(--line);border-radius:7px;font-size:12px;color:#c4ced8}
+.timeline{display:grid;gap:0}
+.job{display:grid;grid-template-columns:190px 1fr;gap:28px;padding:22px 0;border-bottom:1px solid var(--line)}
+.job:last-child{border:0}
+.date{font:11px "DM Mono",monospace;color:var(--muted);padding-top:4px}
+.job h3{font-size:17px;letter-spacing:-.02em}
+.company{color:var(--blue);font-size:13px;margin:3px 0 8px}
+.job p{color:var(--muted);font-size:13px;max-width:760px}
+.callout{background:linear-gradient(120deg,#142538,#151d29);border:1px solid #29415b;border-radius:12px;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.callout h2{font-size:25px;margin-bottom:7px}
+.callout p{color:var(--muted);font-size:13px}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px}
+.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.textlink{color:var(--blue)}
+@media(max-width:800px){
+ .hero{grid-template-columns:1fr;gap:28px;padding-top:60px}
+ .about-grid{grid-template-columns:1fr}
+ .metrics{grid-template-columns:repeat(2,1fr)}
+ .skills-grid{grid-template-columns:repeat(2,1fr)}
+ .navlinks{gap:13px}
+}
+@media(max-width:560px){
+ .wrap{width:min(100% - 30px,var(--max))}
+ .nav{padding:12px 0;align-items:flex-start;flex-direction:column;gap:10px}
+ .navlinks{width:100%;overflow:auto;padding-bottom:3px;font-size:12px}
+ .navright{display:none}
+ .hero{padding:48px 0}
+ .lead{font-size:16px}
+ .repo-grid,.skills-grid{grid-template-columns:1fr}
+ .job{grid-template-columns:1fr;gap:5px}
+ .section{padding:45px 0}
+ .section-head{display:block}
+ .sub{margin-top:9px}
+ .callout{align-items:flex-start;flex-direction:column}
+}
+.tool img{width:14px;height:14px;margin-right:7px;vertical-align:-2px}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="wrap nav">
+  <a class="brand" href="#top"><span class="mark">DR</span><span>Devaki Nandan Ray</span></a>
+  <nav class="navlinks" aria-label="Main navigation">
+   <a href="#about">About</a><a href="#work">Projects</a><a href="#capabilities">Capabilities</a><a href="#journey">Experience</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="navright"><span class="pill">PROGRAM DELIVERY / INDIA</span></div>
+ </div>
+</header>
+<main id="top">
+ <section class="wrap hero">
+  <div>
+   <div class="eyebrow">Program &amp; Delivery Management · EdTech</div>
+   <h1>Building better systems for <span>learning delivery.</span></h1>
+   <p class="lead">I'm Devaki Nandan Ray, a Program &amp; Delivery Manager working across executive education, academic operations and learner experience. I turn complex program requirements into clear workflows, reliable execution and measurable outcomes.</p>
+   <p class="hero-note">Currently at TeamLease EdTech · Supporting programs across the IIT and IIM ecosystem.</p>
+   <div class="actions">
+    <a class="btn primary" href="#work">Explore my work <span>↗</span></a>
+    <a class="btn" href="https://www.linkedin.com/in/devakinray/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+    <a class="btn" href="mailto:hello.devakiray@gmail.com">Email me ↗</a>
+   </div>
+  </div>
+  <aside class="profile-card">
+   <div class="profile-top"><div class="avatar">DR</div><div><div class="profile-name">Devaki Nandan Ray</div><div class="profile-handle">program-delivery · edtech · operations</div></div></div>
+   <div class="status"><span class="dot"></span> Focused on practical systems and delivery</div>
+   <div class="profile-list">
+    <div class="profile-row"><span>Current role</span><strong>Manager | Program</strong></div>
+    <div class="profile-row"><span>Organisation</span><strong>TeamLease EdTech</strong></div>
+    <div class="profile-row"><span>Program ecosystem</span><strong>IIT Delhi · IIT Jammu · IIM Kashipur</strong></div>
+    <div class="profile-row"><span>Experience</span><strong>8+ years</strong></div>
+    <div class="profile-row"><span>Core focus</span><strong>Program operations</strong></div>
+   </div>
+  </aside>
+ </section>
+
+ <section class="section" id="about"><div class="wrap">
+  <div class="section-head"><div><div class="kicker">01 / About</div><h2>Operations thinking.<br>People-first delivery.</h2></div><p class="sub">A practical mix of program coordination, learning operations, product thinking and continuous improvement.</p></div>
+  <div class="about-grid">
+   <div class="copy">
+    <p>My work sits at the intersection of <strong>program delivery, academic operations and learner experience</strong>. At TeamLease EdTech, I support executive education programs across leading institutions, coordinating academic activities, faculty and learner communication, LMS updates, live-session readiness and day-to-day execution.</p>
+    <p>Before this, I supported Microsoft's Enterprise Skills Initiative through Allyis, coordinating large-scale technical training across APAC and MEA. I have also worked in AI skilling, product management, customer operations and partner enablement.</p>
+    <p>This portfolio is a working showcase of the methods I use: clear ownership, useful documentation, thoughtful reporting and repeatable operating processes. Project examples are designed as reusable demonstrations and do not contain confidential employer or learner data.</p>
+   </div>
+   <aside class="sidebox">
+    <h3>What guides my work</h3>
+    <div class="fact"><strong>Clarity</strong><small>Make ownership, timelines and next steps visible.</small></div>
+    <div class="fact"><strong>Consistency</strong><small>Build workflows teams can repeat and improve.</small></div>
+    <div class="fact"><strong>Learner focus</strong><small>Keep the learner experience central to delivery decisions.</small></div>
+    <div class="fact"><strong>Evidence</strong><small>Use feedback and operational data to guide action.</small></div>
+   </aside>
+  </div>
+  <div class="metrics">
+   <div class="metric"><b>500+</b><span>Technical training programs coordinated</span></div>
+   <div class="metric"><b>98%</b><span>On-time delivery at Allyis</span></div>
+   <div class="metric"><b>100%</b><span>On-time execution across 3+ NetZeroX programs</span></div>
+   <div class="metric"><b>20%</b><span>Learner engagement improvement at NetCom</span></div>
+  </div>
+ </div></section>
+
+ <section class="section" id="work"><div class="wrap">
+  <div class="section-head"><div><div class="kicker">02 / Selected work</div><h2>Practical projects.<br>Reusable resources.</h2></div><p class="sub">A portfolio roadmap built around the work of a modern EdTech Program Manager. These are project concepts to develop and publish as GitHub repositories.</p></div>
+  <div class="repo-grid">
+   <article class="repo"><div class="repo-title"><span class="repo-icon">▣</span> edtech-program-management-os</div><p>A practical operating system for managing an education program from kickoff to closure: plans, trackers, meeting rhythms, checklists and reporting templates.</p><div class="tags"><span class="tag">Program Management</span><span class="tag">Templates</span><span class="tag">Documentation</span></div><div class="repo-foot"><span>Flagship project</span><span class="status-tag">Roadmap</span></div></article>
+   <article class="repo"><div class="repo-title"><span class="repo-icon">▣</span> academic-operations-toolkit</div><p>Reusable academic operations resources for calendars, faculty coordination, session readiness, assessment schedules and learner communication.</p><div class="tags"><span class="tag">Academic Ops</span><span class="tag">LMS</span><span class="tag">Checklists</span></div><div class="repo-foot"><span>Operations toolkit</span><span class="status-tag">Roadmap</span></div></article>
+   <article class="repo"><div class="repo-title"><span class="repo-icon">▣</span> learner-success-dashboard</div><p>A sample analytics project to track attendance, engagement, feedback, learner follow-ups and program health using synthetic data.</p><div class="tags"><span class="tag">Excel</span><span class="tag">Power BI</span><span class="tag">Analytics</span></div><div class="repo-foot"><span>Analytics project</span><span class="status-tag">Roadmap</span></div></article>
+   <article class="repo"><div class="repo-title"><span class="repo-icon">▣</span> program-governance-framework</div><p>Example governance pack covering RACI, RAID log, risk review, escalation matrix, decision log, SOP structure and stakeholder reporting.</p><div class="tags"><span class="tag">Governance</span><span class="tag">RACI</span><span class="tag">RAID</span></div><div class="repo-foot"><span>Governance toolkit</span><span class="status-tag">Roadmap</span></div></article>
+   <article class="repo"><div class="repo-title"><span class="repo-icon">▣</span> executive-education-playbook</div><p>A delivery playbook for cohort-based executive education, covering onboarding, live sessions, campus immersion, learner support and closure.</p><div class="tags"><span class="tag">Executive Education</span><span class="tag">Learner Journey</span></div><div class="repo-foot"><span>Playbook</span><span class="status-tag">Roadmap</span></div></article>
+   <article class="repo"><div class="repo-title"><span class="repo-icon">▣</span> program-management-templates</div><p>A clean library of project plans, weekly status reports, action trackers, meeting notes, communication plans and retrospective formats.</p><div class="tags"><span class="tag">Templates</span><span class="tag">Google Workspace</span><span class="tag">Microsoft 365</span></div><div class="repo-foot"><span>Resource library</span><span class="status-tag">Roadmap</span></div></article>
+  </div>
+ </div></section>
+
+ <section class="section" id="capabilities"><div class="wrap">
+  <div class="section-head"><div><div class="kicker">03 / Capabilities</div><h2>How I create value.</h2></div><p class="sub">The core disciplines behind reliable program delivery and a consistent learner experience.</p></div>
+  <div class="skills-grid">
+   <div class="skill"><h3>Program delivery</h3><p>Planning, schedules, milestones, delivery readiness, execution tracking and closure.</p></div>
+   <div class="skill"><h3>Academic operations</h3><p>Faculty coordination, academic calendars, session readiness, assessments and campus activities.</p></div>
+   <div class="skill"><h3>Learner experience</h3><p>Onboarding, learner communication, attendance follow-ups, feedback and issue resolution.</p></div>
+   <div class="skill"><h3>Governance &amp; process</h3><p>RACI, SOPs, escalation paths, risk tracking, decision logs and operating rhythms.</p></div>
+   <div class="skill"><h3>Reporting &amp; analytics</h3><p>Operational trackers, attendance and feedback insights, dashboards and stakeholder updates.</p></div>
+   <div class="skill"><h3>Cross-functional work</h3><p>Coordination across faculty, academic teams, learners, product, technology and partners.</p></div>
+  </div>
+  <div class="tools">
+   <span class="tool"><img src="https://cdn.simpleicons.org/googlesheets/c4ced8" alt="" onerror="this.remove()">Google Sheets</span><span class="tool"><img src="https://cdn.simpleicons.org/googleforms/c4ced8" alt="" onerror="this.remove()">Google Forms</span><span class="tool"><img src="https://cdn.simpleicons.org/googlecalendar/c4ced8" alt="" onerror="this.remove()">Google Calendar</span><span class="tool"><img src="https://cdn.simpleicons.org/googledrive/c4ced8" alt="" onerror="this.remove()">Google Drive</span><span class="tool">Microsoft Excel</span><span class="tool">Power BI</span><span class="tool">Microsoft Teams</span><span class="tool"><img src="https://cdn.simpleicons.org/jira/c4ced8" alt="" onerror="this.remove()">Jira</span><span class="tool"><img src="https://cdn.simpleicons.org/confluence/c4ced8" alt="" onerror="this.remove()">Confluence</span><span class="tool"><img src="https://cdn.simpleicons.org/moodle/c4ced8" alt="" onerror="this.remove()">Moodle LMS</span><span class="tool"><img src="https://cdn.simpleicons.org/salesforce/c4ced8" alt="" onerror="this.remove()">Salesforce</span><span class="tool">Power Automate</span>
+  </div>
+ </div></section>
+
+ <section class="section" id="journey"><div class="wrap">
+  <div class="section-head"><div><div class="kicker">04 / Career journey</div><h2>Experience across delivery,<br>technology and operations.</h2></div><p class="sub">A career spanning enterprise learning, EdTech, product operations and customer experience.</p></div>
+  <div class="timeline">
+   <article class="job"><div class="date">AUG 2026 - PRESENT</div><div><h3>Manager | Program</h3><div class="company">TeamLease EdTech · Noida</div><p>Supporting executive education program operations across IIT Delhi, IIT Jammu and IIM Kashipur. Focus areas include academic coordination, learner communication, LMS workflows, live-session readiness, assessments and program execution.</p></div></article>
+   <article class="job"><div class="date">JAN 2026 - MAR 2026</div><div><h3>Program Delivery Manager</h3><div class="company">NetZeroX AI</div><p>Built delivery operations and governance processes for AI and energy skilling programs, supporting APAC delivery and cross-functional coordination.</p></div></article>
+   <article class="job"><div class="date">JUL 2025 - NOV 2025</div><div><h3>Partner Development Representative</h3><div class="company">NetCom Learning</div><p>Supported enterprise learning partners and program coordination, contributing to a 20% improvement in learner engagement through targeted interventions.</p></div></article>
+   <article class="job"><div class="date">DEC 2022 - JUL 2025</div><div><h3>Training Program Coordinator · DelOps Asia</h3><div class="company">Allyis · Microsoft Enterprise Skills Initiative</div><p>Coordinated 500+ technical training programs across Azure, AI, Security and Data for enterprise customers across APAC and MEA, maintaining 98% on-time delivery.</p></div></article>
+   <article class="job"><div class="date">SEP 2022 - DEC 2022</div><div><h3>Associate Product Analyst</h3><div class="company">TrainerGoesOnline</div><p>Worked on product analysis and cross-functional coordination.</p></div></article>
+   <article class="job"><div class="date">AUG 2021 - SEP 2022</div><div><h3>Associate Product Manager</h3><div class="company">Petpooja</div><p>Worked across product lifecycle activities for web, mobile and backend platforms serving B2B and B2C users.</p></div></article>
+   <article class="job"><div class="date">JAN 2020 - AUG 2021</div><div><h3>Team Coach</h3><div class="company">Advantmed India</div><p>Led a team of 13, with a focus on quality and customer operations.</p></div></article>
+   <article class="job"><div class="date">JUN 2017 - JAN 2020</div><div><h3>Operations roles</h3><div class="company">GirnarSoft (InsuranceDekho) · Zopper · Easypolicy</div><p>Developed a foundation in business operations, customer experience, process improvement and service delivery.</p></div></article>
+  </div>
+ </div></section>
+
+ <section class="section" id="contact"><div class="wrap">
+  <div class="callout"><div><div class="kicker">05 / Connect</div><h2>Let's make program delivery better.</h2><p>Open to conversations around EdTech, executive education, program operations and learning technology.</p></div><div class="actions" style="margin:0"><a class="btn primary" href="https://www.linkedin.com/in/devakinray/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn" href="mailto:hello.devakiray@gmail.com">Email ↗</a><a class="btn" href="https://devakiray.substack.com/" target="_blank" rel="noopener">Substack ↗</a></div></div>
+ </div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© 2026 Devaki Nandan Ray · Noida, India</span><span>Built around clarity, consistency and thoughtful delivery.</span></div></footer>
+</body>
+</html>
