@@ -117,6 +117,7 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
  .callout{align-items:flex-start;flex-direction:column}
 }
 .tool img{width:14px;height:14px;margin-right:7px;vertical-align:-2px}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.gallery figure{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}.gallery figure:nth-child(-n+2),.gallery figure:last-child{grid-column:1/-1}.gallery img{display:block;width:100%;height:300px;object-fit:cover}.gallery figure:nth-child(-n+2) img,.gallery figure:last-child img{height:auto}.gallery figcaption{padding:10px 14px;color:var(--muted);font-size:12px}@media(max-width:560px){.gallery{grid-template-columns:1fr}.gallery img{height:auto}}
 </style>
 </head>
 <body>
@@ -124,7 +125,7 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
  <div class="wrap nav">
   <a class="brand" href="#top"><span class="mark">DR</span><span>Devaki Nandan Ray</span></a>
   <nav class="navlinks" aria-label="Main navigation">
-   <a href="#about">About</a><a href="#work">Projects</a><a href="#capabilities">Capabilities</a><a href="#journey">Experience</a><a href="#contact">Contact</a>
+   <a href="#about">About</a><a href="#work">Projects</a><a href="#capabilities">Capabilities</a><a href="#journey">Experience</a><a href="#moments">Moments</a><a href="#contact">Contact</a>
   </nav>
   <div class="navright"><span class="pill">PROGRAM DELIVERY / INDIA</span></div>
  </div>
@@ -220,8 +221,10 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
   </div>
  </div></section>
 
+ <section class="section" id="moments"><div class="wrap"><div class="section-head"><div><div class="kicker">Work moments</div><h2>People and places.</h2></div></div><div class="gallery"><figure><img src="images/microsoft.jpg" alt="At a Microsoft office" loading="lazy" width="1400" height="630"><figcaption>At a Microsoft office</figcaption></figure><figure><img src="images/cohort.jpg" alt="Group photo at an event" loading="lazy" width="1400" height="557"><figcaption>Group photo at an event</figcaption></figure><figure><img src="images/virtual-session.jpg" alt="In a virtual session" loading="lazy" width="1400" height="1162"><figcaption>In a virtual session</figcaption></figure><figure><img src="images/team-outing.jpg" alt="Team outing" loading="lazy" width="1400" height="632"><figcaption>Team outing</figcaption></figure><figure><img src="images/team-dinner.jpg" alt="Team dinner" loading="lazy" width="1400" height="788"><figcaption>Team dinner</figcaption></figure></div></div></section>
+
  <section class="section" id="contact"><div class="wrap">
-  <div class="callout"><div><div class="kicker">05 / Connect</div><h2>Let's make program delivery better.</h2><p>Open to conversations around EdTech, executive education, program operations and learning technology.</p></div><div class="actions" style="margin:0"><a class="btn primary" href="https://www.linkedin.com/in/devakinray/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn" href="mailto:hello.devakiray@gmail.com">Email ↗</a><a class="btn" href="https://devakiray.substack.com/" target="_blank" rel="noopener">Substack ↗</a></div></div>
+  <div class="callout"><div><div class="kicker">Connect</div><h2>Let's make program delivery better.</h2><p>Open to conversations around EdTech, executive education, program operations and learning technology.</p></div><div class="actions" style="margin:0"><a class="btn primary" href="https://www.linkedin.com/in/devakinray/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn" href="mailto:hello.devakiray@gmail.com">Email ↗</a><a class="btn" href="https://devakiray.substack.com/" target="_blank" rel="noopener">Substack ↗</a></div></div>
  </div></section>
 </main>
 <footer><div class="wrap footer-inner"><span>© 2026 Devaki Nandan Ray · Noida, India</span><span>Built around clarity, consistency and thoughtful delivery.</span></div></footer>
